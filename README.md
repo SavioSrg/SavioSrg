@@ -19,7 +19,7 @@ Sou um desenvolvedor e estudante de Sistemas de Informação na PUC Minas, apaix
 * **Backend & Ferramentas:** React(iniciando), Next.js (iniciando), APIs, Git
 * **Conceitos:** Lógica de Programação, Estrutura de Dados
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SavioSrg&layout=compact&theme=dracula)
+[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SavioSrg&layout=compact&theme=dracula)](https://github.com/anuraghazra/github-readme-stats)
 
 ---
 
