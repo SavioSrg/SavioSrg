@@ -19,7 +19,7 @@ Sou um desenvolvedor e estudante de Sistemas de Informação na PUC Minas, apaix
 * **Backend & Ferramentas:** React(iniciando), Next.js (iniciando), APIs, Git
 * **Conceitos:** Lógica de Programação, Estrutura de Dados
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&hide_title=true&langs_count=4&theme=nord)](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&hide_title=true&langs_count=4&theme=nord)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=saviosrg&hide_title=true&langs_count=4&theme=nord)](https://github-stats-extended.vercel.app/api/top-langs?username=anuraghazra&hide_title=true&langs_count=4&theme=nord)
 
 ---
 
