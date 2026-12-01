@@ -29,6 +29,6 @@ Estou em busca da minha **primeira posição como desenvolvedor Java júnior**.
 * **[catalogo-api](https://github.com/SavioSrg/catalogo-api)** — API REST de catálogo de produtos e categorias com Spring Boot, JPA e PostgreSQL. Tem DTOs, paginação, códigos HTTP corretos (404 e 409), migrations com Flyway e Docker Compose. *Em evolução.*
 * **[Fórum Hub](https://github.com/SavioSrg/java/tree/main/Desafios-Alura/forumHub)** — API REST de fórum com Spring Boot, Spring Security e JWT, JPA, Flyway e Bean Validation.
 * **[LiterAlura](https://github.com/SavioSrg/java/tree/main/Desafios-Alura/LiterAlura)** — aplicação Spring Boot que consome uma API de livros e persiste os dados em PostgreSQL com JPA.
-* **[Exercícios de Java](https://github.com/SavioSrg/java)** — 75 exercícios praticados em 2026 (POO, coleções, exceções, streams).
+* **[Exercícios de Java](https://github.com/SavioSrg/java)** — exercícios praticados (POO, coleções, exceções, streams).
 
 ---
