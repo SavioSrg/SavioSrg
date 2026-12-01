@@ -2,7 +2,6 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/savio-sergio" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:saviosrg@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://saviosrg.github.io/portfolio" target="_blank">
     <img src="https://img.shields.io/badge/🔗 Meu%20Portfólio-000?style=for-the-badge&logo=github&logoColor=white">
   </a>
@@ -33,5 +32,3 @@ Estou em busca da minha **primeira posição como desenvolvedor Java júnior**.
 * **[Exercícios de Java](https://github.com/SavioSrg/java)** — 75 exercícios praticados em 2026 (POO, coleções, exceções, streams).
 
 ---
-
-📫 **Contato:** saviosrg@gmail.com
