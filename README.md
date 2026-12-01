@@ -1,44 +1,37 @@
 # 👋 Olá, eu sou o Sávio Sérgio!
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/saviosergio" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/savio-sergio" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:saviosrg@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://saviosrg.github.io/portfolio" target="_blank">
     <img src="https://img.shields.io/badge/🔗 Meu%20Portfólio-000?style=for-the-badge&logo=github&logoColor=white">
   </a>
 </p>
 
-Sou estudante de **Sistemas de Informação na PUC Minas**, atualmente no último período, e estou direcionando minha carreira para o desenvolvimento **Backend com Java**.
+**Desenvolvedor backend Java júnior.** Concluinte de **Sistemas de Informação na PUC Minas** (dez/2026), com a formação **Oracle Next Education (348 h)**, projetos com Spring Boot e experiência com dados e automação de processos.
 
-Tenho experiência e estudos em desenvolvimento web e, atualmente, estou aprofundando meus conhecimentos em **Java, orientação a objetos, Collections, Generics, tratamento de exceções e estruturas de dados**, com foco em evoluir para o ecossistema **Spring Boot** e desenvolvimento de APIs REST.
-
----
-
-### 🚀 Atualmente estudando
-
-* **Linguagem:** Java
-* **Backend:** Spring Boot, REST APIs
-* **Persistência:** PostgreSQL, JPA / Hibernate
-* **Build & Versionamento:** Maven, Git
-* **Java:** Orientação a Objetos, Collections, Generics, Exceptions, Streams e APIs da linguagem
-* **Conceitos:** Estruturas de Dados, Complexidade Big O, SOLID e boas práticas de desenvolvimento
-
-### 💻 Conhecimentos complementares
-
-* **Frontend:** HTML5, CSS3, JavaScript e TypeScript
-* **Banco de Dados:** SQL
-* **Ferramentas:** Git, GitHub
+Estou em busca da minha **primeira posição como desenvolvedor Java júnior**.
 
 ---
 
-### 📊 GitHub
+### 🧰 Stack
 
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs?username=saviosrg\&hide_title=true\&langs_count=4\&theme=nord)](https://github-stats-extended.vercel.app/api/top-langs?username=saviosrg&hide_title=true&langs_count=4&theme=nord)
+* **Backend:** Java, Spring Boot, Spring Data JPA, Spring Security, APIs REST
+* **Banco de dados:** PostgreSQL, MySQL, SQL, migrations com Flyway
+* **Ferramentas:** Git, GitHub, Maven, Docker Compose
+* **Dados e automação:** Power BI (Power Query, DAX), Power Apps, automação de processos
+
+**Estudando agora:** testes (JUnit e Mockito), Spring Security com JWT no meu projeto principal e Docker.
 
 ---
 
-### 🚀 Projetos em Destaque
+### 🚀 Projetos em destaque
 
-* **Projetos Java:** Exercícios e aplicações desenvolvidos para aprofundar conhecimentos em orientação a objetos, Collections, Generics, estruturas de dados e boas práticas de programação.
-* **dynamic-product-table:** Sistema de cadastro e listagem de produtos desenvolvido com HTML, CSS e JavaScript, utilizando `localStorage` para persistência de dados.
-* **veterinary-clinic-website:** Landing page desenvolvida com HTML e CSS, voltada para uma clínica veterinária.
+* **[catalogo-api](https://github.com/SavioSrg/catalogo-api)** — API REST de catálogo de produtos e categorias com Spring Boot, JPA e PostgreSQL. Tem DTOs, paginação, códigos HTTP corretos (404 e 409), migrations com Flyway e Docker Compose. *Em evolução.*
+* **[Fórum Hub](https://github.com/SavioSrg/java/tree/main/Desafios-Alura/forumHub)** — API REST de fórum com Spring Boot, Spring Security e JWT, JPA, Flyway e Bean Validation.
+* **[LiterAlura](https://github.com/SavioSrg/java/tree/main/Desafios-Alura/LiterAlura)** — aplicação Spring Boot que consome uma API de livros e persiste os dados em PostgreSQL com JPA.
+* **[Exercícios de Java](https://github.com/SavioSrg/java)** — 75 exercícios praticados em 2026 (POO, coleções, exceções, streams).
+
+---
+
+📫 **Contato:** saviosrg@gmail.com
