@@ -20,7 +20,7 @@ Estou em busca da minha **primeira posição como desenvolvedor Java júnior**.
 * **Ferramentas:** Git, GitHub, Maven, Docker Compose
 * **Dados e automação:** Power BI (Power Query, DAX), Power Apps, automação de processos
 
-**Estudando agora:** testes (JUnit e Mockito), Spring Security com JWT no meu projeto principal e Docker.
+**Estudando agora:** testes (JUnit e Mockito), Spring Security com JWT em meu projeto principal [(catalogo-api)](https://github.com/SavioSrg/catalogo-api) e Docker.
 
 ---
 
